@@ -5,8 +5,6 @@
   Abidjan, Côte d'Ivoire
 </p>
 
-<p align="center">Official personal site of Jay Ess Agba — Founder &amp; CEO at Sustainnov, Software Engineer, and Independent AI Researcher based in Abidjan, Côte d'Ivoire. Creator of Mind and Limitrum.</p>
-
 <p align="center">
   <a href="https://jayden-siete.github.io" title="Personal website"><img src="https://jayden-siete.github.io/favicon.svg" alt="Personal website" width="40"></a>
   &nbsp;&nbsp;
