@@ -1,15 +1,37 @@
-# Jay Ess Agba
+<h1 align="center">Jay Ess Agba</h1>
 
-**Software Engineer · Founder & CEO at Sustainnov · Independent AI Researcher**
+<p align="center">
+  <strong>Founder &amp; CEO at Sustainnov · Software Engineer · Independent AI Researcher</strong><br>
+  Abidjan, Côte d'Ivoire
+</p>
+
+<p align="center">Official personal site of Jay Ess Agba — Founder &amp; CEO at Sustainnov, Software Engineer, and Independent AI Researcher based in Abidjan, Côte d'Ivoire. Creator of Mind and Limitrum.</p>
+
+<p align="center">
+  <a href="https://jayden-siete.github.io" title="Personal website"><img src="https://jayden-siete.github.io/favicon.svg" alt="Personal website" width="40"></a>
+  &nbsp;&nbsp;
+  <a href="https://sustainnov.net" title="Sustainnov"><img src="https://jayden-siete.github.io/images/logos/sustainnov.webp" alt="Sustainnov" width="40"></a>
+  &nbsp;&nbsp;
+  <a href="https://mindapp.chat" title="Mind"><img src="https://jayden-siete.github.io/images/logos/mind.webp" alt="Mind" width="40"></a>
+  &nbsp;&nbsp;
+  <a href="https://limitrum.com" title="Limitrum"><img src="https://jayden-siete.github.io/images/logos/limitrum.webp" alt="Limitrum" width="40"></a>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/jay-agba/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://orcid.org/0009-0002-9232-8259"><img src="https://img.shields.io/badge/ORCID-0009--0002--9232--8259-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"></a>
+  <a href="https://x.com/jaydensiete"><img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+</p>
+
+<p align="center">
+  <a href="https://www.npmjs.com/package/@limitrum/sdk"><img src="https://img.shields.io/npm/v/%40limitrum%2Fsdk?style=flat-square&label=Limitrum%20SDK" alt="Limitrum SDK version"></a>
+  <a href="https://github.com/Jayden-Siete/Limitrum/blob/main/LICENSE"><img src="https://img.shields.io/github/license/Jayden-Siete/Limitrum?style=flat-square" alt="MIT License"></a>
+  <a href="https://doi.org/10.5281/zenodo.25544034"><img src="https://img.shields.io/badge/Technical%20Report-DOI%2010.5281%2Fzenodo.25544034-blue?style=flat-square" alt="Limitrum technical report"></a>
+</p>
+
+## About
 
 I build AI products and runtime governance for autonomous agents, with a focus on deterministic authorization, trustworthy systems, and practical engineering.
-
-[Personal website](https://jayden-siete.github.io) · [Sustainnov](https://sustainnov.net) · [Mind](https://mindapp.chat) · [LinkedIn](https://www.linkedin.com/in/jay-agba/) · [ORCID](https://orcid.org/0009-0002-9232-8259) · [X](https://x.com/jaydensiete)
-
-[![Limitrum SDK](https://img.shields.io/npm/v/%40limitrum%2Fsdk?style=flat-square&label=Limitrum%20SDK)](https://www.npmjs.com/package/@limitrum/sdk)
-[![MIT license](https://img.shields.io/github/license/Jayden-Siete/Limitrum?style=flat-square)](https://github.com/Jayden-Siete/Limitrum/blob/main/LICENSE)
-[![Technical report DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25544034-blue?style=flat-square)](https://doi.org/10.5281/zenodo.25544034)
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0002--9232--8259-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0002-9232-8259)
 
 ## Focus
 
@@ -31,4 +53,4 @@ I build AI products and runtime governance for autonomous agents, with a focus o
 - [Limitrum software release](https://doi.org/10.5281/zenodo.25489968)
 - [ORCID research profile](https://orcid.org/0009-0002-9232-8259)
 
-I’m open to research collaborations, applied AI engineering, and partnerships around trustworthy AI and agent systems.
+Open to research collaborations, applied AI engineering, and partnerships around trustworthy AI and agent systems.
