@@ -40,10 +40,28 @@ I build AI products and runtime governance for autonomous agents, with a focus o
 
 ## Selected work
 
-- **[Limitrum](https://github.com/Jayden-Siete/Limitrum)** — an open-source policy kernel that evaluates sensitive AI-agent actions before they reach tools, APIs, data, or infrastructure. [Project site](https://limitrum.com)
-- **[Mind](https://mindapp.chat)** — a BYOK AI platform and product work by Sustainnov.
-- **[Sustainnov](https://sustainnov.net)** — technology and AI initiatives for organizations and individuals.
-- **[Personal website](https://jayden-siete.github.io)** — background, projects, and research links.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://limitrum.com"><img src="assets/featured-cards/limitrum.jpeg" alt="Limitrum website preview card" width="380"></a>
+      <p><strong><a href="https://limitrum.com">Limitrum</a></strong><br>Open-source policy kernel for autonomous AI agents.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://mindapp.chat"><img src="assets/featured-cards/mind.jpeg" alt="Mind website preview card" width="380"></a>
+      <p><strong><a href="https://mindapp.chat">Mind</a></strong><br>AI platform and products by Sustainnov.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://sustainnov.net"><img src="assets/featured-cards/sustainnov.jpeg" alt="Sustainnov website preview card" width="380"></a>
+      <p><strong><a href="https://sustainnov.net">Sustainnov</a></strong><br>Websites, AI products, and business automation.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://jayden-siete.github.io"><img src="assets/featured-cards/personal-site.jpeg" alt="Jay Ess Agba personal website preview card" width="380"></a>
+      <p><strong><a href="https://jayden-siete.github.io">Personal website</a></strong><br>Biography, projects, and research profile.</p>
+    </td>
+  </tr>
+</table>
 
 ## Research
 
